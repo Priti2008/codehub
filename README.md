@@ -16,5 +16,10 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/codehub/tree/main/0485-max-consecutive-ones/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 <!---LeetCode Topics End-->
