@@ -9,6 +9,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Priti2008/codehub/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
+| [2685-count-the-number-of-complete-components](https://github.com/Priti2008/codehub/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -22,4 +23,16 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2685-count-the-number-of-complete-components](https://github.com/Priti2008/codehub/tree/main/2685-count-the-number-of-complete-components/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2685-count-the-number-of-complete-components](https://github.com/Priti2008/codehub/tree/main/2685-count-the-number-of-complete-components/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2685-count-the-number-of-complete-components](https://github.com/Priti2008/codehub/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 <!---LeetCode Topics End-->
