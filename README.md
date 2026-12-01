@@ -17,6 +17,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Priti2008/codehub/tree/main/0011-container-with-most-water/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/codehub/tree/main/0485-max-consecutive-ones/) | Easy |
 ## Binary Search
@@ -35,4 +36,12 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2685-count-the-number-of-complete-components](https://github.com/Priti2008/codehub/tree/main/2685-count-the-number-of-complete-components/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Priti2008/codehub/tree/main/0011-container-with-most-water/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Priti2008/codehub/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
