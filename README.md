@@ -21,10 +21,12 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | [0011-container-with-most-water](https://github.com/Priti2008/codehub/tree/main/0011-container-with-most-water/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/codehub/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0704-binary-search](https://github.com/Priti2008/codehub/tree/main/0704-binary-search/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0704-binary-search](https://github.com/Priti2008/codehub/tree/main/0704-binary-search/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
