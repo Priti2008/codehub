@@ -81,6 +81,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Priti2008/codehub/tree/main/0002-add-two-numbers/) | Medium |
+| [0009-palindrome-number](https://github.com/Priti2008/codehub/tree/main/0009-palindrome-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
