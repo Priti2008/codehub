@@ -20,6 +20,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | [0001-two-sum](https://github.com/Priti2008/codehub/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/Priti2008/codehub/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0011-container-with-most-water](https://github.com/Priti2008/codehub/tree/main/0011-container-with-most-water/) | Medium |
+| [0031-next-permutation](https://github.com/Priti2008/codehub/tree/main/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Priti2008/codehub/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/codehub/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -48,6 +49,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Priti2008/codehub/tree/main/0011-container-with-most-water/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Priti2008/codehub/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0031-next-permutation](https://github.com/Priti2008/codehub/tree/main/0031-next-permutation/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
