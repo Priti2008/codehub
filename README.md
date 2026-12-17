@@ -23,6 +23,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | [0031-next-permutation](https://github.com/Priti2008/codehub/tree/main/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Priti2008/codehub/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0041-first-missing-positive](https://github.com/Priti2008/codehub/tree/main/0041-first-missing-positive/) | Hard |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/codehub/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/Priti2008/codehub/tree/main/0704-binary-search/) | Easy |
 ## Binary Search
@@ -59,6 +60,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Priti2008/codehub/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Priti2008/codehub/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0041-first-missing-positive](https://github.com/Priti2008/codehub/tree/main/0041-first-missing-positive/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
