@@ -24,6 +24,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/codehub/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Priti2008/codehub/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0041-first-missing-positive](https://github.com/Priti2008/codehub/tree/main/0041-first-missing-positive/) | Hard |
+| [0053-maximum-subarray](https://github.com/Priti2008/codehub/tree/main/0053-maximum-subarray/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/codehub/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/Priti2008/codehub/tree/main/0704-binary-search/) | Easy |
 ## Binary Search
@@ -98,6 +99,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Priti2008/codehub/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/Priti2008/codehub/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0053-maximum-subarray](https://github.com/Priti2008/codehub/tree/main/0053-maximum-subarray/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -110,4 +112,8 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Priti2008/codehub/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Priti2008/codehub/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
