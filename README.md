@@ -90,10 +90,12 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Priti2008/codehub/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/Priti2008/codehub/tree/main/0009-palindrome-number/) | Easy |
+| [0050-powx-n](https://github.com/Priti2008/codehub/tree/main/0050-powx-n/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Priti2008/codehub/tree/main/0002-add-two-numbers/) | Medium |
+| [0050-powx-n](https://github.com/Priti2008/codehub/tree/main/0050-powx-n/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
