@@ -26,6 +26,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | [0041-first-missing-positive](https://github.com/Priti2008/codehub/tree/main/0041-first-missing-positive/) | Hard |
 | [0053-maximum-subarray](https://github.com/Priti2008/codehub/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/Priti2008/codehub/tree/main/0054-spiral-matrix/) | Medium |
+| [0169-majority-element](https://github.com/Priti2008/codehub/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Priti2008/codehub/tree/main/0229-majority-element-ii/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/codehub/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/Priti2008/codehub/tree/main/0704-binary-search/) | Easy |
@@ -65,6 +66,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | [0001-two-sum](https://github.com/Priti2008/codehub/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Priti2008/codehub/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0041-first-missing-positive](https://github.com/Priti2008/codehub/tree/main/0041-first-missing-positive/) | Hard |
+| [0169-majority-element](https://github.com/Priti2008/codehub/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Priti2008/codehub/tree/main/0229-majority-element-ii/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -107,6 +109,7 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 | [0004-median-of-two-sorted-arrays](https://github.com/Priti2008/codehub/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/Priti2008/codehub/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0053-maximum-subarray](https://github.com/Priti2008/codehub/tree/main/0053-maximum-subarray/) | Medium |
+| [0169-majority-element](https://github.com/Priti2008/codehub/tree/main/0169-majority-element/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -134,13 +137,16 @@ A collection of solutions to various Codewars problems! - Created using [CodeHub
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Priti2008/codehub/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Priti2008/codehub/tree/main/0229-majority-element-ii/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Priti2008/codehub/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Priti2008/codehub/tree/main/0229-majority-element-ii/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Priti2008/codehub/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Priti2008/codehub/tree/main/0229-majority-element-ii/) | Medium |
 <!---LeetCode Topics End-->
